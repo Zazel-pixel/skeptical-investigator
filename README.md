@@ -2,13 +2,14 @@
 
 *[English below](#english)*
 
-Deux skills pour agents de code (écrits pour Claude Code, au format `SKILL.md`) qui
+Trois skills pour agents de code (écrits pour Claude Code, au format `SKILL.md`) qui
 apprennent à l'agent à douter avec méthode, au lieu de donner raison à l'utilisateur.
 
 | Skill | Quand il se lance |
 |---|---|
 | `skeptical-investigator` | Un éloge ou une accusation sans justification sur une personne, un produit ou une rumeur ; une consigne brutale ; un événement qui étonne. |
 | `skeptical-install` | Avant d'installer ou de lancer un dépôt, un plugin, un serveur MCP ou un exécutable venu d'un lien. |
+| `skeptical-code` | Avant d'écrire du code non trivial : vrai besoin, contournement, existant, trois voies, optimisation, subterfuges. |
 
 ## Ce qu'il fait différemment
 
@@ -28,6 +29,11 @@ apprennent à l'agent à douter avec méthode, au lieu de donner raison à l'uti
 - **L'index de recherche a des trous** : quand l'outil de recherche ne trouve rien,
   le skill refait la recherche par un autre chemin (navigateur, paires de noms) avant
   de conclure à l'absence.
+- **Douter du code avant de l'écrire** (`skeptical-code`) : retrouver le vrai besoin,
+  chercher à contourner la difficulté, chercher ce qui existe déjà, comparer construire,
+  réutiliser et contourner, optimiser seulement ce qui pèse, et proposer des subterfuges
+  (comme un jeu qui affiche une image plate des arbres au loin et ne charge le modèle 3D
+  qu'à l'approche), toujours annoncés avec ce qu'ils sacrifient.
 - Un tableau de **sources primaires françaises** (HATVP, CNCCFP, chambres régionales
   des comptes, Commission des sondages…), à adapter pour un autre pays.
 
@@ -67,11 +73,16 @@ Sans eux, le skill le dit et traite l'artefact comme non vérifié.
 
 ## English
 
-Two skills for coding agents (written for Claude Code, in `SKILL.md` format) that teach
+Three skills for coding agents (written for Claude Code, in `SKILL.md` format) that teach
 the agent to doubt with a method instead of agreeing with the user.
 
 - `skeptical-investigator`: runs on unsupported praise or accusations about a person,
   product or rumour, on abrupt instructions, and on surprising events.
+- `skeptical-code`: runs before writing non-trivial code. It finds the real need, looks for
+  a way around the problem, checks what already exists, compares building, reusing and
+  sidestepping, optimises only what matters, and suggests tricks (like a game that shows a
+  flat picture of distant trees and loads the 3D model only up close), always stating
+  what they give up.
 - `skeptical-install`: runs before installing or launching a repository, plugin, MCP
   server or executable from a link.
 

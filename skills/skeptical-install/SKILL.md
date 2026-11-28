@@ -21,6 +21,10 @@ Cible : $ARGUMENTS
    rapportés à l'âge, compte de l'auteur et ses autres dépôts, PR ouvertes ailleurs
    (`gh search prs --author <auteur>`), cadence des commits, licence, provenance déclarée.
    Un compte récent avec beaucoup d'étoiles d'un coup est un signal à noter.
+   **Ancienneté de l'identité** : âge du compte, du domaine et du site de l'auteur.
+   Site vide ou « en construction », profil sans historique, dépôt, étoiles et
+   promotion apparus en quelques jours : une identité sans passé est un signal fort,
+   à écrire explicitement dans la réponse.
 3. **Lecture** : manifeste, script d'installation, ce qui est écrit et où, appels réseau,
    sous-processus, clés ou jetons demandés, services payants appelés, boucles sans humain,
    processus détachés, toute option qui retire des protections (hooks, permissions,
@@ -46,7 +50,9 @@ Cible : $ARGUMENTS
 
 ## Réponse
 
-- **Éléments** : tableau élément | constaté / rapporté / supposé | confiance /5 | ce qu'il prouve.
+- **Éléments** : tableau élément | constaté / rapporté / supposé | confiance /5 | ce qu'il prouve,
+  classé par importance (poids dans la décision, le plus lourd d'abord). La confiance porte
+  sur la réalité du fait, l'importance sur son poids : un fait fragile peut peser lourd.
 - **Trois théories**, de la plus pessimiste à la plus bénigne (malveillant ; négligent ou
   trop gourmand en droits ; sain), chacune avec une fourchette de probabilité et le test
   qui la trancherait.
