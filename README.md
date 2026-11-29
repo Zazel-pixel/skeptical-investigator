@@ -29,6 +29,10 @@ apprennent à l'agent à douter avec méthode, au lieu de donner raison à l'uti
 - **L'index de recherche a des trous** : quand l'outil de recherche ne trouve rien,
   le skill refait la recherche par un autre chemin (navigateur, paires de noms) avant
   de conclure à l'absence.
+- **Étoiles achetées** (`skeptical-install`) : une méthode validée par un achat contrôlé
+  pour reconnaître des étoiles, forks et abonnés GitHub achetés, même quand la liste des
+  stargazers est indisponible. Elle repose sur les mêmes comptes retrouvés sur des dépôts
+  sans rapport entre eux, et sur les comptes que tout le lot suit.
 - **Douter du code avant de l'écrire** (`skeptical-code`) : retrouver le vrai besoin,
   chercher à contourner la difficulté, chercher ce qui existe déjà, comparer construire,
   réutiliser et contourner, optimiser seulement ce qui pèse, et proposer des subterfuges
@@ -103,6 +107,10 @@ What sets it apart:
   presented as established without a court ruling.
 - **Search indexes have gaps**: when the search tool finds nothing, the skill searches
   again another way before concluding that nothing exists.
+- **Purchased stars** (`skeptical-install`): a method, checked against a controlled
+  purchase, for spotting bought GitHub stars, forks and followers, even when the
+  stargazer list is unavailable. It looks for the same accounts across unrelated
+  repositories and for the accounts the whole batch follows.
 
 The skills are written in French. The primary-source table targets France and needs
 adapting elsewhere. No scripts, no paid services. `skeptical-install` uses two free

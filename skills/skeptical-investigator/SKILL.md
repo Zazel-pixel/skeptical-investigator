@@ -69,7 +69,9 @@ recherche (ou noter pourquoi il ne s'applique pas) :
 3. **Amplification** : croissance d'audience, publicités, bots, comptes récents, phrases
    répétées en commentaire, relais coordonnés. Une formule reprise mot pour mot par de
    nombreux comptes se cherche telle quelle, entre guillemets : date d'apparition, premiers
-   comptes à la poster, âge de ces comptes.
+   comptes à la poster, âge de ces comptes. Pour des étoiles, forks ou abonnés GitHub,
+   la méthode est dans `skeptical-install/references/etoiles-achetees.md` : chercher les
+   mêmes comptes sur des dépôts sans rapport entre eux.
 4. **Réseau** : presse d'influence et d'enquête (lettres confidentielles, hebdomadaires
    satiriques, sites d'investigation) : entourage, soutiens, conseillers.
 5. **Canal médiatique** : à qui appartiennent les médias qui en parlent le plus,
