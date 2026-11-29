@@ -10,6 +10,9 @@
 - `skeptical-install` : renvoi vers cette référence quand la popularité d'un dépôt
   paraît suspecte.
 - `skeptical-investigator` : renvoi vers la même référence depuis l'angle « Amplification ».
+- README : lancement automatique de `skeptical-install`, qui peut refuser l'installation
+  d'un dépôt suspect et demande confirmation. Nouvelle section « Essais » : un dépôt
+  suspect et un achat contrôlé, en français et en anglais.
 
 ## 1.1.0
 
