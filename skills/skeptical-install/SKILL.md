@@ -21,6 +21,9 @@ Cible : $ARGUMENTS
    rapportés à l'âge, compte de l'auteur et ses autres dépôts, PR ouvertes ailleurs
    (`gh search prs --author <auteur>`), cadence des commits, licence, provenance déclarée.
    Un compte récent avec beaucoup d'étoiles d'un coup est un signal à noter.
+   **Popularité suspecte** (étoiles ou forks très nombreux pour l'âge, peu de watchers,
+   liste des stargazers indisponible, PR de promotion en masse) : lire
+   `references/etoiles-achetees.md` et vérifier si les étoiles viennent d'un lot acheté.
    **Ancienneté de l'identité** : âge du compte, du domaine et du site de l'auteur.
    Site vide ou « en construction », profil sans historique, dépôt, étoiles et
    promotion apparus en quelques jours : une identité sans passé est un signal fort,
