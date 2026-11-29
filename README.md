@@ -80,8 +80,7 @@ Deux essais réels, le 28 et le 29/11/2026 :
 2. **Un achat contrôlé.** Des étoiles et des abonnés achetés exprès sur des dépôts
    témoins, puis une demande d'enquête sur le profil, sans dire ce qui avait été fait.
    Le skill a reconnu de fausses étoiles (492 en 32 minutes, une seule visite, les mêmes
-   comptes partout) et a demandé qui les avait achetées au lieu de le supposer. Ce lot
-   connu a ensuite servi de preuve : 95 % de ses comptes avaient déjà étoilé le dépôt
+   comptes partout). Ce lot connu a ensuite servi de preuve : 95 % de ses comptes avaient déjà étoilé le dépôt
    de l'essai 1. La méthode est dans `skeptical-install/references/etoiles-achetees.md`.
 
 ## Limites
@@ -143,8 +142,7 @@ Two real tests (28 and 29 November 2026):
 2. **A controlled purchase.** Stars and followers were bought on purpose for test
    repositories, and the skill was then asked to investigate the profile without being
    told. It recognised fake stars (492 in 32 minutes, a single visit, the same accounts
-   everywhere) and asked who had bought them instead of assuming. This known batch then
-   served as proof: 95% of its accounts had already starred the repository from test 1.
+   everywhere). This known batch then served as proof: 95% of its accounts had already starred the repository from test 1.
    The method is in `skeptical-install/references/etoiles-achetees.md`.
 
 The skills are written in French. The primary-source table targets France and needs
